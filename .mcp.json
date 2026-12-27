@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hyvo": {
+      "type": "http",
+      "url": "https://api.gethyvo.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "hyvo",
+  "displayName": "Hyvo",
+  "version": "1.0.0",
+  "description": "Social media MCP server: plan, write, schedule and publish posts in your brand voice from Claude Code.",
+  "author": {
+    "name": "HYVO INC.",
+    "email": "support@gethyvo.com",
+    "url": "https://gethyvo.com"
+  },
+  "homepage": "https://gethyvo.com/mcp/claude-code",
+  "repository": "https://github.com/subarna-basnet/hyvo-mcp",
+  "keywords": [
+    "social media",
+    "mcp",
+    "scheduling",
+    "linkedin",
+    "instagram",
+    "bluesky"
+  ],
+  "privacyPolicyUrl": "https://gethyvo.com/legal/privacy-policy",
+  "license": "MIT"
+}

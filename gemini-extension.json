@@ -1,0 +1,11 @@
+{
+  "name": "hyvo",
+  "version": "1.0.0",
+  "description": "Social media MCP server: plan, write, schedule and publish posts in your brand voice from Gemini CLI.",
+  "mcpServers": {
+    "hyvo": {
+      "httpUrl": "https://api.gethyvo.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

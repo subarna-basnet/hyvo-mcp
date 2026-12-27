@@ -1,0 +1,11 @@
+{
+  "name": "hyvo",
+  "owner": { "name": "HYVO INC.", "email": "support@gethyvo.com" },
+  "plugins": [
+    {
+      "name": "hyvo",
+      "source": "./",
+      "description": "Social media MCP server for Claude Code: plan, write, schedule and publish posts in your brand voice."
+    }
+  ]
+}
